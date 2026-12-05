@@ -715,3 +715,10 @@ main {
     padding-top: 6vh;
   }
 }
+
+/* Sabil logo: ink on light, paper on dark */
+.sabil-logo{display:inline-flex;align-items:center;line-height:0}
+.sabil-logo .logo-paper{display:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sabil-logo .logo-ink{display:none}:root:not([data-theme="light"]) .sabil-logo .logo-paper{display:block}}
+:root[data-theme="dark"] .sabil-logo .logo-ink{display:none}
+:root[data-theme="dark"] .sabil-logo .logo-paper{display:block}
