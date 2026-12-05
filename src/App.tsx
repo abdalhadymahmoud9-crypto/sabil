@@ -505,7 +505,7 @@ export default function App() {
   return (
     <>
       <aside id="side" className={isSidebarOpen ? 'on' : ''}>
-        <div className="brand" style={{display:'flex',alignItems:'center',gap:6}}><img src="/assets/aistudio/App_icon_and_favicon_1x_8a38fada.png" alt="" aria-hidden="true" width={40} height={40} style={{width:40,height:40,objectFit:'contain',flexShrink:0}} /><span>AYAH (آية)</span></div>
+        <div className="brand" style={{display:'flex',alignItems:'center',gap:6}}><img src="/assets/aistudio/App_icon_and_favicon_1x_8a38fada.png" alt="" aria-hidden="true" width={40} height={40} style={{width:40,height:40,objectFit:'contain',flexShrink:0}} /><span>Sabil (سبيل)</span></div>
 
         <button className="sbtn" id="new" onClick={startNewChat}>
           ✎ محادثة جديدة
@@ -583,7 +583,7 @@ export default function App() {
           >
             ☰
           </button>
-          <span className="name" style={{display:'inline-flex',alignItems:'center',gap:4}}><img src="/assets/aistudio/App_icon_and_favicon_1x_8a38fada.png" alt="" aria-hidden="true" width={32} height={32} style={{width:32,height:32,objectFit:'contain',flexShrink:0}} /><span>AYAH (آية)</span></span>
+          <span className="name" style={{display:'inline-flex',alignItems:'center',gap:4}}><img src="/assets/aistudio/App_icon_and_favicon_1x_8a38fada.png" alt="" aria-hidden="true" width={32} height={32} style={{width:32,height:32,objectFit:'contain',flexShrink:0}} /><span>Sabil (سبيل)</span></span>
         </div>
 
         <div id="scroll" ref={scrollContainerRef}>
@@ -784,7 +784,7 @@ export default function App() {
           </div>
         </div>
         <div className="note">
-          قد يخطئ «AYAH (آية)»، فتثبّت من الأدلة وراجع أهل العلم الثقات، ولا سيما في النوازل.
+          قد يخطئ «Sabil (سبيل)»، فتثبّت من الأدلة وراجع أهل العلم الثقات، ولا سيما في النوازل.
         </div>
       </main>
 
@@ -918,7 +918,7 @@ export default function App() {
           </div>
 
           <div className="about">
-            «AYAH (آية)» مساعد علمي شرعي على منهج أهل السنة والجماعة بفهم السلف الصالح. لا يغني عن سؤال العلماء الثقات.
+            «Sabil (سبيل)» مساعد علمي شرعي على منهج أهل السنة والجماعة بفهم السلف الصالح. لا يغني عن سؤال العلماء الثقات.
           </div>
         </div>
       </div>
