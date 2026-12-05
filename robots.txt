@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ayah-ai-iota.vercel.app/sitemap.xml
