@@ -1,11 +1,17 @@
-<div align="center">
+# Sabil (سبيل)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+مساعد بحث شرعي بالذكاء الاصطناعي، بيرجع للمصادر من القرآن والسنة بفهم أهل السنة والجماعة، وبيوضّح المرجع لكل إجابة.
 
-  <h1>Built with AI Studio</h2>
+An AI Islamic research assistant that answers from Quran and Sunnah sources and cites its references.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Live: https://abdalhady-sabil.vercel.app
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Run locally
 
-</div>
+```
+npm install --legacy-peer-deps
+cp .env.example .env   # set GEMINI_API_KEY
+npm run dev
+```
+
+Stack: React, Vite, Tailwind, Express (Vercel function), Gemini, Firebase.
