@@ -1,6 +1,6 @@
 {
   "framework": "vite",
-  "buildCommand": "vite build",
+  "buildCommand": "node scripts/decode-assets.mjs && vite build",
   "outputDirectory": "dist",
   "functions": {
     "api/index.ts": {
