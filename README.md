@@ -4,7 +4,7 @@
 
 An AI Islamic research assistant that answers from Quran and Sunnah sources and cites its references.
 
-Live: https://abdalhady-sabil.vercel.app
+Live site: https://abdalhady-sabil.vercel.app
 
 ## Run locally
 
@@ -15,3 +15,4 @@ npm run dev
 ```
 
 Stack: React, Vite, Tailwind, Express (Vercel function), Gemini, Firebase.
+
