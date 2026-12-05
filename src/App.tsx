@@ -505,7 +505,7 @@ export default function App() {
   return (
     <>
       <aside id="side" className={isSidebarOpen ? 'on' : ''}>
-        <div className="brand" style={{display:'flex',alignItems:'center',gap:6}}><img src="/assets/aistudio/App_icon_and_favicon_1x_8a38fada.png" alt="" aria-hidden="true" width={40} height={40} style={{width:40,height:40,objectFit:'contain',flexShrink:0}} /><span>Sabil (سبيل)</span></div>
+        <div className="brand" style={{display:'flex',alignItems:'center',gap:6}}><span className="sabil-logo"><img className="logo-ink" src="/assets/sabil/sabil-lockup-horizontal-ink.svg" alt="Sabil (سبيل)" height={40} style={{height:40,width:'auto'}} /><img className="logo-paper" src="/assets/sabil/sabil-lockup-horizontal-paper.svg" alt="" aria-hidden="true" height={40} style={{height:40,width:'auto'}} /></span></div>
 
         <button className="sbtn" id="new" onClick={startNewChat}>
           ✎ محادثة جديدة
@@ -583,7 +583,7 @@ export default function App() {
           >
             ☰
           </button>
-          <span className="name" style={{display:'inline-flex',alignItems:'center',gap:4}}><img src="/assets/aistudio/App_icon_and_favicon_1x_8a38fada.png" alt="" aria-hidden="true" width={32} height={32} style={{width:32,height:32,objectFit:'contain',flexShrink:0}} /><span>Sabil (سبيل)</span></span>
+          <span className="name" style={{display:'inline-flex',alignItems:'center',gap:4}}><span className="sabil-logo"><img className="logo-ink" src="/assets/sabil/sabil-lockup-horizontal-ink.svg" alt="Sabil (سبيل)" height={32} style={{height:32,width:'auto'}} /><img className="logo-paper" src="/assets/sabil/sabil-lockup-horizontal-paper.svg" alt="" aria-hidden="true" height={32} style={{height:32,width:'auto'}} /></span></span>
         </div>
 
         <div id="scroll" ref={scrollContainerRef}>
