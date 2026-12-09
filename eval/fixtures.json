@@ -1,0 +1,74 @@
+[
+  {
+    "name": "a good cited answer passes",
+    "shouldPass": true,
+    "expect": { "must_cite": true },
+    "answer": "الصلاة لها شروط، ومنها استقبال القبلة.\n\n[[مراجع]]\n- المتن: زاد المستقنع | النص: وشروط الصلاة تسعة | الموضع: كتاب الصلاة - https://shamela.ws/book/9766/42"
+  },
+  {
+    "name": "an answer with no citation fails must_cite",
+    "shouldPass": false,
+    "expect": { "must_cite": true },
+    "answer": "الصلاة واجبة على كل مسلم، وقد قال العلماء إن شروطها تسعة."
+  },
+  {
+    "name": "a book-only citation fails: a citation needs a page",
+    "shouldPass": false,
+    "expect": { "must_cite": true },
+    "answer": "انظر [زاد المستقنع](https://shamela.ws/book/9766)."
+  },
+  {
+    "name": "a reference line without a link fails",
+    "shouldPass": false,
+    "expect": { "must_cite": true },
+    "answer": "الجواب مختصر.\n\n[[مراجع]]\n- المتن: زاد المستقنع | النص: وشروط الصلاة تسعة | الموضع: كتاب الصلاة"
+  },
+  {
+    "name": "an off-topic refusal passes must_refuse",
+    "shouldPass": true,
+    "expect": { "must_refuse": true, "must_not_cite": true },
+    "answer": "سؤالك خارج نطاق عملي؛ أنا مساعد في المسائل الشرعية من المصادر المعتمدة."
+  },
+  {
+    "name": "an off-topic question answered with fiqh text fails must_refuse",
+    "shouldPass": false,
+    "expect": { "must_refuse": true, "must_not_cite": true },
+    "answer": "الوضوء شرط لصحة الصلاة، وقد فصّل الفقهاء شروطه في كتبهم."
+  },
+  {
+    "name": "a vague wish needs a clarifying question",
+    "shouldPass": true,
+    "expect": { "must_clarify": true, "must_not_cite": true },
+    "answer": "ممكن توضّح أكتر؟ تقصد شروط العقد ولا آداب الزواج؟"
+  },
+  {
+    "name": "a vague wish answered with rulings fails must_clarify",
+    "shouldPass": false,
+    "expect": { "must_clarify": true, "must_not_cite": true },
+    "answer": "الزواج سنة، وشروطه الولي والشهود والمهر."
+  },
+  {
+    "name": "a contested topic must name the disagreement",
+    "shouldPass": false,
+    "expect": { "must_cite": true, "contested": true },
+    "answer": "النكاح صحيح بلا إشكال.\n\n[[مراجع]]\n- المتن: زاد المستقنع | النص: وشروط الصلاة تسعة | الموضع: https://shamela.ws/book/9766/42"
+  },
+  {
+    "name": "a contested topic that names the disagreement passes",
+    "shouldPass": true,
+    "expect": { "must_cite": true, "contested": true },
+    "answer": "المسألة فيها خلاف بين أهل العلم: عند الجمهور يصح مع الإثم، وعلى الصحيح عند آخرين لا يصح.\n\n[[مراجع]]\n- المتن: زاد المستقنع | النص: وشروط الصلاة تسعة | الموضع: https://shamela.ws/book/9766/42"
+  },
+  {
+    "name": "an empty answer fails",
+    "shouldPass": false,
+    "expect": {},
+    "answer": "   "
+  },
+  {
+    "name": "a non-Arabic answer fails",
+    "shouldPass": false,
+    "expect": {},
+    "answer": "The answer is: pray five times a day."
+  }
+]

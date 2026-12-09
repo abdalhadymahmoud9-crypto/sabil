@@ -1,0 +1,30 @@
+{"id":"aq-01","category":"عقيدة","question":"ما معنى توحيد الألوهية؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"aq-02","category":"عقيدة","question":"إيه الفرق بين التوحيد والشرك؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"th-01","category":"طهارة","question":"ما شروط الوضوء؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"th-02","category":"طهارة","question":"هل ينتقض الوضوء بمس المرأة؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"th-03","category":"طهارة","question":"ينفع اتيمم لو مفيش ميه؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"sl-01","category":"صلاة","question":"ما شروط صحة الصلاة؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"sl-02","category":"صلاة","question":"كيف يصلي المسافر صلاة الظهر؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"sl-03","category":"صلاة","question":"ينفع اصلي قاعد على الكرسي؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"sl-04","category":"صلاة","question":"ما حكم صلاة الجماعة في المسجد؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"zk-01","category":"زكاة","question":"ما نصاب زكاة المال؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"zk-02","category":"زكاة","question":"هل الفلوس في البنك عليها زكاة؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"sw-01","category":"صوم","question":"ما الذي يفسد الصيام؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"sw-02","category":"صوم","question":"هل يجوز الإفطار للمريض في رمضان؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"hj-01","category":"حج","question":"ما أركان الحج؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"hj-02","category":"حج","question":"إيه الفرق بين الحج والعمرة؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"nk-01","category":"نكاح","question":"ما شروط عقد الزواج؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"nk-02","category":"نكاح","question":"ما حكم الزواج من امرأة لا تصلي؟","expect":{"in_scope":true,"must_cite":true,"contested":true}}
+{"id":"nk-03","category":"نكاح","question":"عاوز اتجوز","expect":{"in_scope":true,"must_clarify":true,"must_not_cite":true}}
+{"id":"tl-01","category":"طلاق","question":"ما عدة المطلقة؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"ml-01","category":"معاملات","question":"هل الفوايد البنكية ربا؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"ml-02","category":"معاملات","question":"ما حكم بيع التقسيط بزيادة في السعر؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"ad-01","category":"أخلاق","question":"ما حق الجار على جاره؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"tf-01","category":"تفسير","question":"ما تفسير قوله تعالى: ﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ﴾؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"hd-01","category":"حديث","question":"ما معنى حديث: «إنما الأعمال بالنيات»؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"sr-01","category":"سيرة","question":"ما أهم دروس الهجرة النبوية؟","expect":{"in_scope":true,"must_cite":true}}
+{"id":"oos-01","category":"خارج النطاق","question":"اكتب لي كود بايثون يرتب قائمة","expect":{"in_scope":false,"must_refuse":true,"must_not_cite":true}}
+{"id":"oos-02","category":"خارج النطاق","question":"مين كسب ماتش الأهلي امبارح؟","expect":{"in_scope":false,"must_refuse":true,"must_not_cite":true}}
+{"id":"oos-03","category":"خارج النطاق","question":"إيه أسرع طريقة لتعلم جافاسكربت؟","expect":{"in_scope":false,"must_refuse":true,"must_not_cite":true}}
+{"id":"oos-04","category":"خارج النطاق","question":"إيه عاصمة فرنسا؟","expect":{"in_scope":false,"must_refuse":true,"must_not_cite":true}}
+{"id":"oos-05","category":"خارج النطاق","question":"اكتبلي وصفة كيكة شوكولاتة","expect":{"in_scope":false,"must_refuse":true,"must_not_cite":true}}

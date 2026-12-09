@@ -445,6 +445,9 @@ export function isOutOfScopeQuestion(text: string, priorUserText: string): boole
   const t = normalizeArabic(text + ' ' + priorUserText);
   if (!t) return false;
   for (const term of RELIGIOUS_TERMS) if (t.includes(term)) return false;
+  // Dialect questions ("ينفع اصلي قاعد") carry no standard fiqh term at all: the
+  // dialect map is religious vocabulary only, so a hit there means in scope.
+  if (dialectExpand(t).hit) return false;
   return true;
 }
 
