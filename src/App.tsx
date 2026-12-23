@@ -508,7 +508,7 @@ export default function App() {
         <div className="brand" style={{display:'flex',alignItems:'center',gap:6}}><span className="sabil-logo"><img className="logo-ink" src="/assets/sabil/sabil-lockup-horizontal-ink.svg" alt="Sabil (سبيل)" height={40} style={{height:40,width:'auto'}} /><img className="logo-paper" src="/assets/sabil/sabil-lockup-horizontal-paper.svg" alt="" aria-hidden="true" height={40} style={{height:40,width:'auto'}} /></span></div>
 
         <button className="sbtn" id="new" onClick={startNewChat}>
-          ✎ محادثة جديدة
+          + محادثة جديدة
         </button>
 
         <input
@@ -539,10 +539,15 @@ export default function App() {
                 title="حذف المحادثة"
                 onClick={e => deleteChat(c.id, e)}
               >
-                🗑
+                ×
               </button>
             </div>
           ))}
+        </div>
+
+        <div className="quote">
+          ﴿قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ﴾
+          <cite>الزمر ٩</cite>
         </div>
 
         {/* Account and Sync Status */}
@@ -564,26 +569,54 @@ export default function App() {
         {/* Google Sign In / Account Button */}
         {!currentUser ? (
           <button className="sbtn" onClick={handleSignIn}>
-            👤 تسجيل الدخول والمزامنة
+            تسجيل الدخول والمزامنة
           </button>
         ) : null}
 
         <button className="sbtn" id="gear" onClick={() => setIsSettingsOpen(true)}>
-          ⚙ الإعدادات
+          الإعدادات
         </button>
       </aside>
 
       <main>
         <div className="top">
-          <button
-            id="menu"
-            className={isSidebarOpen ? 'on' : ''}
-            onClick={() => setIsSidebarOpen(prev => !prev)}
-            aria-label="القائمة الجانبية"
-          >
-            ☰
-          </button>
-          <span className="name" style={{display:'inline-flex',alignItems:'center',gap:4}}><span className="sabil-logo"><img className="logo-ink" src="/assets/sabil/sabil-lockup-horizontal-ink.svg" alt="Sabil (سبيل)" height={32} style={{height:32,width:'auto'}} /><img className="logo-paper" src="/assets/sabil/sabil-lockup-horizontal-paper.svg" alt="" aria-hidden="true" height={32} style={{height:32,width:'auto'}} /></span></span>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0 }}>
+            <button
+              id="menu"
+              className={isSidebarOpen ? 'on' : ''}
+              onClick={() => setIsSidebarOpen(prev => !prev)}
+              aria-label="القائمة الجانبية"
+            >
+              ☰
+            </button>
+            <div className="title">
+              <b>{currentChat ? currentChat.title : 'سبيل — مساعد بحث شرعي'}</b>
+              <span>{currentChat ? 'محادثة محفوظة في سبيل' : 'اسأل، وكل إجابة معها مصادرها'}</span>
+            </div>
+          </div>
+          <nav className="topics-bar">
+            <button
+              className={selectedTopic === null ? 'on' : ''}
+              onClick={() => {
+                if (currentChat) startNewChat();
+                setSelectedTopic(null);
+              }}
+            >
+              الكل
+            </button>
+            {Object.keys(TOPICS).map(topic => (
+              <button
+                key={topic}
+                className={selectedTopic === topic ? 'on' : ''}
+                onClick={() => {
+                  if (currentChat) startNewChat();
+                  setSelectedTopic(prev => (prev === topic ? null : topic));
+                }}
+              >
+                {topic}
+              </button>
+            ))}
+          </nav>
         </div>
 
         <div id="scroll" ref={scrollContainerRef}>
@@ -592,20 +625,6 @@ export default function App() {
               <div className="welcome">
                 <div className="bis">بسم الله الرحمن الرحيم</div>
                 <h2>بماذا أستطيع خدمتك؟</h2>
-                <div className="topics">
-                  {Object.keys(TOPICS).map(topic => (
-                    <button
-                      key={topic}
-                      className={`card ${selectedTopic === topic ? 'on' : ''}`}
-                      style={{ padding: '6px 14px' }}
-                      onClick={() =>
-                        setSelectedTopic(prev => (prev === topic ? null : topic))
-                      }
-                    >
-                      {topic}
-                    </button>
-                  ))}
-                </div>
                 <div className="cards">
                   {displayedCards.map((suggestion, index) => (
                     <button
@@ -639,8 +658,8 @@ export default function App() {
 
                 return (
                   <div key={index} className="row">
-                    <div className="av">آ</div>
-                    <div style={{ flex: 1, minWidth: 0 }}>
+                    <article className="answer">
+                      <p className="lab">الجواب</p>
                       <div
                         className={`body ${m.isError ? 'err' : ''}`}
                         dangerouslySetInnerHTML={{
@@ -660,7 +679,6 @@ export default function App() {
                             title="عرض أو طي المتون والمراجع المعتمدة"
                           >
                             <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                              <span>📖</span>
                               <span>المتون والمراجع العلمية المعتمدة</span>
                               <span className="ref-badge">{formatted.references.length}</span>
                             </span>
@@ -677,15 +695,14 @@ export default function App() {
                                   <div key={rIdx} className="ref-card">
                                     <div className="ref-card-header">
                                       <span className="ref-title">
-                                        <span>📜</span>
                                         <span>{ref.title}</span>
                                       </span>
                                       {ref.location && (
-                                        <span className="ref-loc">📍 {ref.location}</span>
+                                        <span className="ref-loc">{ref.location}</span>
                                       )}
                                     </div>
                                     <div className="ref-excerpt">
-                                      «{ref.excerpt}»
+                                      «{ref.excerpt.trim()}»
                                     </div>
                                     <button
                                       type="button"
@@ -736,7 +753,6 @@ export default function App() {
                             }
                             title="طلب إجابة أقصر وموجزة بدون إخلال بالتفاصيل"
                           >
-                            <span>⚡</span>
                             <span>إيجاز مختصر (بدون إخلال)</span>
                           </button>
                           <button
@@ -749,12 +765,11 @@ export default function App() {
                             }
                             title="طلب إجابة مفصلة وبسط واسع للمسألة"
                           >
-                            <span>🔍</span>
                             <span>بسط وتفصيل مستقصى</span>
                           </button>
                         </div>
                       )}
-                    </div>
+                    </article>
                   </div>
                 );
               })
