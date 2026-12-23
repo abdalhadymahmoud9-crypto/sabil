@@ -505,7 +505,13 @@ export default function App() {
   return (
     <>
       <aside id="side" className={isSidebarOpen ? 'on' : ''}>
-        <div className="brand" style={{display:'flex',alignItems:'center',gap:6}}><span className="sabil-logo"><img className="logo-ink" src="/assets/sabil/sabil-lockup-horizontal-ink.svg" alt="Sabil (سبيل)" height={40} style={{height:40,width:'auto'}} /><img className="logo-paper" src="/assets/sabil/sabil-lockup-horizontal-paper.svg" alt="" aria-hidden="true" height={40} style={{height:40,width:'auto'}} /></span></div>
+        <div className="brand">
+          <div className="brand-tile" aria-hidden="true">س</div>
+          <div className="brand-txt">
+            <b>سبيل</b>
+            <small>SABIL</small>
+          </div>
+        </div>
 
         <button className="sbtn" id="new" onClick={startNewChat}>
           + محادثة جديدة
