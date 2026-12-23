@@ -109,7 +109,44 @@ button {
   padding: 0 4px 30px;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 14px;
+}
+
+.brand-tile {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--accent);
+  color: #FFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1;
+  flex: 0 0 52px;
+}
+
+.brand-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.brand-txt b {
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--on-panel);
+  letter-spacing: -.01em;
+}
+
+.brand-txt small {
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: .52em;
+  color: rgba(244, 237, 227, .5);
 }
 
 /* the wordmark is drawn in paper on the dark panel */
